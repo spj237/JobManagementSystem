@@ -7,11 +7,12 @@ import java.sql.SQLException;
 public class DB {
 	private static String url = "jdbc:mysql://localhost:3306/gestioncandidature";
 	private static String name = "root";
-	private static String password = "#SoB33Vic00237";
+	private static String password = "db_password";
 	static {
 		try {
 			Class.forName("com.mysql.cj.jdbc.Driver");
 		} catch (Exception e) {
+			
 			e.printStackTrace();
 		}
 	}
