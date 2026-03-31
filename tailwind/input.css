@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  button {
+    @apply bg-greenish;
+  }
+}
+@layer utilities {
+  .shade {
+    box-shadow: 0, 0, 10px, rgba(0, 0, 0, 1);
+  }
+  .clip{
+    transform-origin: bottom left;
+   transform: rotate(-50deg);
+ background-color: #20639B;
+  }
+  /* .clipright{
+     transform-origin: bottom right;
+    transform: rotate(50deg);
+   background-color: rgba(0, 204, 204);
+
+  } */
+  .activelog{
+transform: translateX(-110%);
+transition: transform 500ms 500ms;
+  }
+  .activesign{
+    transform: translateX(110%);
+    transition: transform 500ms 500ms;
+  }
+  .max.maxh{
+    @apply max-h-[200px] transition-[max-height] duration-300;
+  }
+}

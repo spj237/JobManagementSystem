@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>JOBM</title>
+    <link rel="icon" href="../../images/favicon.png">
+    <link rel="stylesheet" href="css/output.css">
+
+</head>
+
+<body>
+    <header class="">
+        <nav class="bg-white/60 fixed flex justify-between w-full items-center px-8 py-4 backdrop-blur-md z-[100]">
+            <a href="">
+                <img src="images/logo-header.png" alt="job" class="w-[100px]">
+            </a>
+            <ul class="flex gap-4 items-center">
+                <a href="" class="inline-block hover:border-b-2 border-greenish hover:text-greenish  max-sm:hidden">
+                    <li>offers</li>
+                </a>
+                <a href="" class="inline-block border-b-2 border-greenish text-greenish  max-sm:hidden">
+                    <li>my applications</li>
+                </a>
+                <img src="images/menu@2.png" alt="menu" class="hidden max-sm:block open">
+                <button
+                    class=" bg-bluish rounded-full px-5 py-2 relative text-white before:absolute before:bg-greenish before:w-0 before:h-full before:content-[''] before:left-0 z-50 hover:before:w-full hover:text-white before:-z-10 before:top-0 before:transition-all before:duration-700 before:rounded-full text-center overflow-hidden font-semibold transition-all duration-1000">logout</button>
+            </ul>
+        </nav>
+        <div
+            class="border-4 fixed translate-y-[105%] right-0 flex flex-col gap-3 translate-x-[-100%] h-0 overflow-hidden menu transition-[height] duration-500">
+            <a href="" class="inline-block border-b-2 border-greenish text-greenish ">
+                <li>offers</li>
+            </a>
+            <a href="" class="inline-block hover:border-b-2 border-greenish hover:text-greenish  ">
+                <li>my applications</li>
+            </a>
+        </div>
+    </header>
+    <main class="grid place-items-center w-full h-screen">
+        <div class="bg-greenish shadow-2xl px-5 py-10 max-w-[600px] w-full  overflow-hidden">
+            <form action="" class="flex flex-col text-[20px] gap-5 w-full">
+                <div class="flex justify-between gap-4">
+                    <label for="" class="">Applied for</label>
+                    <input type="text" value="" name="offerTitle" class="w-[70%] outline-bluish">
+                </div>
+                <div class="flex justify-between gap-4">
+                    <label for="cv">cv_url</label>
+                    <input type="text" value="" name="cvUrl" id="cv" class="w-[70%] outline-bluish">
+                </div>
+                <div class="flex justify-between gap-4">
+                    <label for="applicationDate">Application Date</label>
+                    <input type="text" value="" name="" id="applicationDate" class="w-[70%] outline-bluish">
+                </div>
+            </form>
+        </div>
+
+    </main>
+</body>
+
+</html>
